@@ -1,5 +1,5 @@
-const menuButton = document.querySelector('.menu-toggle');
-const navLinks = document.querySelector('.nav-links');
+const menuButton = document.querySelector('.mobile-menu, .menu-toggle');
+const navLinks = document.querySelector('.rail-nav, .nav-links');
 
 if (menuButton && navLinks) {
   menuButton.addEventListener('click', () => {

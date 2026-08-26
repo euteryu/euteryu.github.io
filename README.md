@@ -1,6 +1,6 @@
 # Minseok Ryu — portfolio
 
-A static research and engineering portfolio designed for GitHub Pages and `minseokryu.com`.
+A static neuroscience and robotics portfolio designed for GitHub Pages and `minseokryu.com`.
 
 ## Preview locally
 
