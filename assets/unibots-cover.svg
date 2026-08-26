@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">Abstract Unibots robotics project cover</title><desc id="d">Technical blueprint of a wheeled competition robot.</desc>
+  <rect width="1600" height="900" fill="#315cff"/>
+  <g stroke="#f1f0ea" stroke-width="1" opacity=".2"><path d="M0 100h1600M0 200h1600M0 300h1600M0 400h1600M0 500h1600M0 600h1600M0 700h1600M0 800h1600M100 0v900M200 0v900M300 0v900M400 0v900M500 0v900M600 0v900M700 0v900M800 0v900M900 0v900M1000 0v900M1100 0v900M1200 0v900M1300 0v900M1400 0v900M1500 0v900"/></g>
+  <g fill="none" stroke="#f1f0ea" stroke-width="8">
+    <circle cx="800" cy="450" r="270"/><circle cx="800" cy="450" r="215" stroke-dasharray="16 16"/>
+    <path d="M565 380h470l-52 220H617z"/><circle cx="665" cy="620" r="75" fill="#111317"/><circle cx="935" cy="620" r="75" fill="#111317"/>
+    <path d="M705 380V257h190v123M800 257V145M740 145h120M650 460h300M800 380v180"/>
+  </g>
+  <circle cx="800" cy="145" r="28" fill="#c9ff3d"/>
+  <g fill="#f1f0ea" font-family="Arial" font-weight="700"><text x="62" y="80" font-size="23" letter-spacing="6">PROJECT 01 / ROBOTICS</text><text x="62" y="835" font-size="28">UNIBOTS</text><text x="1320" y="835" font-size="20" letter-spacing="4">MEDIA PLACEHOLDER</text></g>
+</svg>

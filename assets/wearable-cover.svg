@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">Abstract wearable biosignal project cover</title><desc id="d">A stylised forearm surrounded by EMG and EEG signal traces.</desc>
+  <rect width="1600" height="900" fill="#ff604b"/>
+  <g fill="none" stroke="#111317" stroke-width="8"><path d="M-40 300h230l28-75 45 160 60-255 58 228 42-110 53 52h115M1000 585h115l35-130 55 245 55-335 52 245 45-120 48 95h235"/><path d="M718 125c105 24 160 91 152 192l-18 222 102 194-173 79-132-221-18-307c-7-102 17-177 87-159z" fill="#315cff"/><path d="M695 175l128 2M653 306l205 4M660 450l187 3M687 590l173-74" stroke="#f1f0ea" stroke-width="3"/><circle cx="674" cy="309" r="18" fill="#c9ff3d"/><circle cx="828" cy="311" r="18" fill="#c9ff3d"/><circle cx="689" cy="453" r="18" fill="#c9ff3d"/><circle cx="819" cy="454" r="18" fill="#c9ff3d"/></g>
+  <g fill="#111317" font-family="Arial" font-weight="700"><text x="62" y="80" font-size="23" letter-spacing="6">PROJECT 03 / BIOSIGNALS</text><text x="62" y="835" font-size="28">SPIDER-MAN WEARABLE</text><text x="1270" y="835" font-size="20" letter-spacing="4">EMG / EEG</text></g>
+</svg>

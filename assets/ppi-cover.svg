@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">Abstract protein interaction network cover</title><desc id="d">A network of connected molecular nodes.</desc>
+  <rect width="1600" height="900" fill="#111317"/>
+  <g stroke="#a7b6ff" stroke-width="3" opacity=".66"><path d="M270 220L495 350 690 190 850 390 1060 245 1300 365M495 350l-60 245 280 95 135-300 270 245 180-270M270 220l165 375M690 190l25 500M1060 245l60 390M495 350l355 40M850 390l450-25M435 595l685 40"/></g>
+  <g fill="#315cff" stroke="#f1f0ea" stroke-width="5"><circle cx="270" cy="220" r="42"/><circle cx="495" cy="350" r="64"/><circle cx="690" cy="190" r="48"/><circle cx="850" cy="390" r="81"/><circle cx="1060" cy="245" r="52"/><circle cx="1300" cy="365" r="38"/><circle cx="435" cy="595" r="56"/><circle cx="715" cy="690" r="45"/><circle cx="1120" cy="635" r="72"/></g>
+  <g fill="#c9ff3d"><circle cx="495" cy="350" r="17"/><circle cx="850" cy="390" r="22"/><circle cx="1120" cy="635" r="19"/></g>
+  <g fill="#f1f0ea" font-family="Arial" font-weight="700"><text x="62" y="80" font-size="23" letter-spacing="6">PROJECT 02 / COMPUTATIONAL BIOLOGY</text><text x="62" y="835" font-size="28">PROTEIN–PROTEIN INTERACTIONS</text><text x="1320" y="835" font-size="20" letter-spacing="4">NETWORK VIEW</text></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">Abstract CCTA segmentation project cover</title><desc id="d">Layered contours suggesting a segmented cardiac scan.</desc>
+  <rect width="1600" height="900" fill="#e9e8e2"/>
+  <g transform="translate(800 450)" fill="none" stroke-linejoin="round">
+    <path d="M-225-235C-75-330 168-264 269-95c101 170 7 377-166 435-183 61-380-44-414-230-23-127 4-257 86-345z" stroke="#111317" stroke-width="7"/>
+    <path d="M-171-176C-44-256 121-211 205-72c83 137 8 292-129 340-142 49-294-36-321-179-19-97 4-199 74-265z" stroke="#315cff" stroke-width="28"/>
+    <path d="M-105-104C-24-155 86-125 132-39c45 85 3 176-82 207-91 34-184-22-198-112-11-62 3-122 43-160z" stroke="#ff604b" stroke-width="15"/>
+    <path d="M-28-36C25-59 79-11 64 43 47 103-28 112-59 65-85 25-67-19-28-36z" fill="#111317" stroke="#111317" stroke-width="4"/>
+  </g>
+  <g stroke="#111317" stroke-width="2" opacity=".35"><path d="M100 450h1400M800 90v720"/><circle cx="800" cy="450" r="350" fill="none"/></g>
+  <g fill="#111317" font-family="Arial" font-weight="700"><text x="62" y="80" font-size="23" letter-spacing="6">PROJECT 04 / MEDICAL IMAGING</text><text x="62" y="835" font-size="28">CCTA SEGMENTATION</text><text x="1250" y="835" font-size="20" letter-spacing="4">KURF / STUDY</text></g>
+</svg>

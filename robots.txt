@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://minseokryu.com/sitemap.xml
