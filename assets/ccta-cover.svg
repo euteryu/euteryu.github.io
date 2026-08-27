@@ -8,5 +8,4 @@
     <path d="M-28-36C25-59 79-11 64 43 47 103-28 112-59 65-85 25-67-19-28-36z" fill="#111317" stroke="#111317" stroke-width="4"/>
   </g>
   <g stroke="#111317" stroke-width="2" opacity=".35"><path d="M100 450h1400M800 90v720"/><circle cx="800" cy="450" r="350" fill="none"/></g>
-  <g fill="#111317" font-family="Arial" font-weight="700"><text x="62" y="80" font-size="23" letter-spacing="6">PROJECT 04 / MEDICAL IMAGING</text><text x="62" y="835" font-size="28">CCTA SEGMENTATION</text><text x="1250" y="835" font-size="20" letter-spacing="4">KURF / STUDY</text></g>
 </svg>
