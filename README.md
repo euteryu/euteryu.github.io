@@ -19,7 +19,7 @@ This is a static site, so ordinary text can be edited directly in the HTML files
 - `index.html` — landing-page title, portrait text/tickers and the four featured project links.
 - `projects.html` — project archive cards, categories, summaries and filter labels.
 - `projects/unibots/index.html` — full Unibots case study.
-- `projects/spiderman-wearable/index.html` — full Spider-Man wearable case study.
+- `projects/spiderman-wearable/index.html` — full Spider-Man Augmentation case study.
 - `projects/ccta-segmentation/index.html` — full CCTA case study.
 - `projects/ppi-dissertation/index.html` — full protein-interactions case study.
 - `about.html` — biography, interests and profile details.
